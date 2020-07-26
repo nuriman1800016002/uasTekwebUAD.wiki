@@ -1,5 +1,6 @@
 1. Membuat halaman baru yaitu, login dan register di angular dengan perintah **ng g c auth/login**, **ng g c auth/register**.
 kita satukan dalam folder auth.
+
 ![loginregister](https://user-images.githubusercontent.com/62323154/88478557-a08ceb80-cf73-11ea-86e0-64f43891ff43.PNG)
 
 2. Langkah selanjutnya yaitu melakukan navigasi atau routing dari aplikasi angular yang berfungsi untuk menciptakan url baru yang nanti akan mengarahkan ke komponen tertentu. pengaturan routing semuanya dilakukan di app-routing.module.ts.
