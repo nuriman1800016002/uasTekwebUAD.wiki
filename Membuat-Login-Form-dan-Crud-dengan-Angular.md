@@ -10,6 +10,7 @@ kita satukan dalam folder auth.
 ![utlet](https://user-images.githubusercontent.com/62323154/88478750-03cb4d80-cf75-11ea-9454-6b50d8df3349.PNG)
 
 4. Membuat module baru admin dan halaman baru yaitu dashboard dan alamat.Kita satukan dashboard dan alamat pada folder admin.
+
 ![admin](https://user-images.githubusercontent.com/62323154/88478937-3c1f5b80-cf76-11ea-90c0-e63dd2f56765.PNG)
 
 5. Membuat tampilan login pada login.component.html kemudian arahkan halaman login ke dashboard dengan perintah routerLink.
